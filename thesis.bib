@@ -104,7 +104,7 @@
   publisher = {Netflix TechBlog},
   author    = {Blog, Netflix Technology},
   year      = {2017},
-  month     = {Apr},
+  month     = {4},
   langid    = {english}
 } 
 
@@ -602,7 +602,7 @@
   publisher = {Springer Science and Business Media LLC},
   author    = {Kwan, Wai-Chung and Wang, Hong-Ru and Wang, Hui-Min and Wong, Kam-Fai},
   year      = {2023},
-  month     = Jan,
+  month     = {1},
   pages     = {318–334},
   langid    = {english}
 }
@@ -628,7 +628,7 @@
                Sakti, Sakriani  and
                Xue, Nianwen},
   booktitle = {Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)},
-  month     = {May},
+  month     = {5},
   year      = {2024},
   address   = {Torino, Italia},
   publisher = {ELRA and ICCL},
@@ -680,7 +680,7 @@
                Bansal, Mohit  and
                Chen, Yun-Nung},
   booktitle = {Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing},
-  month     = nov,
+  month     = {11},
   year      = {2024},
   address   = {Miami, Florida, USA},
   publisher = {Association for Computational Linguistics},
@@ -708,7 +708,7 @@
   title    = {Collaborative filtering models an experimental and detailed comparative study},
   journal  = {Scientific Reports},
   year     = {2025},
-  month    = {Aug},
+  month    = {8},
   day      = {28},
   volume   = {15},
   number   = {1},
@@ -752,7 +752,7 @@
   title    = {A survey on large language models for recommendation},
   journal  = {World Wide Web},
   year     = {2024},
-  month    = {Aug},
+  month    = {8},
   day      = {22},
   volume   = {27},
   number   = {5},
@@ -848,9 +848,47 @@
   issn       = {1532-4435},
   abstract   = {Contextual bandit algorithms are essential for solving many real-world interactive machine learning problems. Despite multiple recent successes on statistically optimal and computationally efficient methods, the practical behavior of these algorithms is still poorly understood. We leverage the availability of large numbers of supervised learning datasets to empirically evaluate contextual bandit algorithms, focusing on practical methods that learn by relying on optimization oracles from supervised learning. We find that a recent method (Foster et al., 2018) using optimism under uncertainty works the best overall. A surprisingly close second is a simple greedy baseline that only explores implicitly through the diversity of contexts, followed by a variant of Online Cover (Agarwal et al., 2014) which tends to be more conservative but robust to problem specification by design. Along the way, we also evaluate various components of contextual bandit algorithm design such as loss estimators. Overall, this is a thorough study and review of contextual bandit methodology.},
   journal    = {J. Mach. Learn. Res.},
-  month      = jan,
+  month      = {1},
   articleno  = {133},
   numpages   = {49},
   keywords   = {contextual bandits, online learning, evaluation},
   langid     = {english}
+}
+
+@inproceedings{Christakopoulou2016,
+author = {Christakopoulou, Konstantina and Radlinski, Filip and Hofmann, Katja},
+title = {Towards Conversational Recommender Systems},
+year = {2016},
+isbn = {9781450342322},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/2939672.2939746},
+doi = {10.1145/2939672.2939746},
+abstract = {People often ask others for restaurant recommendations as a way to discover new dining experiences. This makes restaurant recommendation an exciting scenario for recommender systems and has led to substantial research in this area. However, most such systems behave very differently from a human when asked for a recommendation. The goal of this paper is to begin to reduce this gap. In particular, humans can quickly establish preferences when asked to make a recommendation for someone they do not know. We address this cold-start recommendation problem in an online learning setting. We develop a preference elicitation framework to identify which questions to ask a new user to quickly learn their preferences. Taking advantage of latent structure in the recommendation space using a probabilistic latent factor model, our experiments with both synthetic and real world data compare different types of feedback and question selection strategies. We find that our framework can make very effective use of online user feedback, improving personalized recommendations over a static model by 25\% after asking only 2 questions. Our results demonstrate dramatic benefits of starting from offline embeddings, and highlight the benefit of bandit-based explore-exploit strategies in this setting.},
+booktitle = {Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining},
+pages = {815–824},
+numpages = {10},
+keywords = {cold-start, online learning, recommender systems},
+location = {San Francisco, California, USA},
+series = {KDD '16},
+langid = {english}
+}
+
+@inproceedings{Xie2021,
+author = {Xie, Zhihui and Yu, Tong and Zhao, Canzhe and Li, Shuai},
+title = {Comparison-based Conversational Recommender System with Relative Bandit Feedback},
+year = {2021},
+isbn = {9781450380379},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3404835.3462920},
+doi = {10.1145/3404835.3462920},
+abstract = {With the recent advances of conversational recommendations, the recommender system is able to actively and dynamically elicit user preference via conversational interactions. To achieve this, the system periodically queries users' preference on attributes and collects their feedback. However, most existing conversational recommender systems only enable the user to provide absolute feedback to the attributes. In practice, the absolute feedback is usually limited, as the users tend to provide biased feedback when expressing the preference. Instead, the user is often more inclined to express comparative preferences, since user preferences are inherently relative. To enable users to provide comparative preferences during conversational interactions, we propose a novel comparison-based conversational recommender system. The relative feedback, though more practical, is not easy to be incorporated since its feedback scale is always mismatched with users' absolute preferences. With effectively collecting and understanding the relative feedback from an interactive manner, we further propose a new bandit algorithm, which we call RelativeConUCB. The experiments on both synthetic and real-world datasets validate the advantage of our proposed method, compared to the existing bandit algorithms in the conversational recommender systems.},
+booktitle = {Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval},
+pages = {1400–1409},
+numpages = {10},
+keywords = {bandit feedback, conversational recommender system, online learning, relative feedback},
+location = {Virtual Event, Canada},
+series = {SIGIR '21},
+langid = {english}
 }
