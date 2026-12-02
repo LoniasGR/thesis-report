@@ -856,39 +856,99 @@
 }
 
 @inproceedings{Christakopoulou2016,
-author = {Christakopoulou, Konstantina and Radlinski, Filip and Hofmann, Katja},
-title = {Towards Conversational Recommender Systems},
-year = {2016},
-isbn = {9781450342322},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-url = {https://doi.org/10.1145/2939672.2939746},
-doi = {10.1145/2939672.2939746},
-abstract = {People often ask others for restaurant recommendations as a way to discover new dining experiences. This makes restaurant recommendation an exciting scenario for recommender systems and has led to substantial research in this area. However, most such systems behave very differently from a human when asked for a recommendation. The goal of this paper is to begin to reduce this gap. In particular, humans can quickly establish preferences when asked to make a recommendation for someone they do not know. We address this cold-start recommendation problem in an online learning setting. We develop a preference elicitation framework to identify which questions to ask a new user to quickly learn their preferences. Taking advantage of latent structure in the recommendation space using a probabilistic latent factor model, our experiments with both synthetic and real world data compare different types of feedback and question selection strategies. We find that our framework can make very effective use of online user feedback, improving personalized recommendations over a static model by 25\% after asking only 2 questions. Our results demonstrate dramatic benefits of starting from offline embeddings, and highlight the benefit of bandit-based explore-exploit strategies in this setting.},
-booktitle = {Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining},
-pages = {815–824},
-numpages = {10},
-keywords = {cold-start, online learning, recommender systems},
-location = {San Francisco, California, USA},
-series = {KDD '16},
-langid = {english}
+  author    = {Christakopoulou, Konstantina and Radlinski, Filip and Hofmann, Katja},
+  title     = {Towards Conversational Recommender Systems},
+  year      = {2016},
+  isbn      = {9781450342322},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  url       = {https://doi.org/10.1145/2939672.2939746},
+  doi       = {10.1145/2939672.2939746},
+  abstract  = {People often ask others for restaurant recommendations as a way to discover new dining experiences. This makes restaurant recommendation an exciting scenario for recommender systems and has led to substantial research in this area. However, most such systems behave very differently from a human when asked for a recommendation. The goal of this paper is to begin to reduce this gap. In particular, humans can quickly establish preferences when asked to make a recommendation for someone they do not know. We address this cold-start recommendation problem in an online learning setting. We develop a preference elicitation framework to identify which questions to ask a new user to quickly learn their preferences. Taking advantage of latent structure in the recommendation space using a probabilistic latent factor model, our experiments with both synthetic and real world data compare different types of feedback and question selection strategies. We find that our framework can make very effective use of online user feedback, improving personalized recommendations over a static model by 25\% after asking only 2 questions. Our results demonstrate dramatic benefits of starting from offline embeddings, and highlight the benefit of bandit-based explore-exploit strategies in this setting.},
+  booktitle = {Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining},
+  pages     = {815–824},
+  numpages  = {10},
+  keywords  = {cold-start, online learning, recommender systems},
+  location  = {San Francisco, California, USA},
+  series    = {KDD '16},
+  langid    = {english}
 }
 
 @inproceedings{Xie2021,
-author = {Xie, Zhihui and Yu, Tong and Zhao, Canzhe and Li, Shuai},
-title = {Comparison-based Conversational Recommender System with Relative Bandit Feedback},
-year = {2021},
-isbn = {9781450380379},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-url = {https://doi.org/10.1145/3404835.3462920},
-doi = {10.1145/3404835.3462920},
-abstract = {With the recent advances of conversational recommendations, the recommender system is able to actively and dynamically elicit user preference via conversational interactions. To achieve this, the system periodically queries users' preference on attributes and collects their feedback. However, most existing conversational recommender systems only enable the user to provide absolute feedback to the attributes. In practice, the absolute feedback is usually limited, as the users tend to provide biased feedback when expressing the preference. Instead, the user is often more inclined to express comparative preferences, since user preferences are inherently relative. To enable users to provide comparative preferences during conversational interactions, we propose a novel comparison-based conversational recommender system. The relative feedback, though more practical, is not easy to be incorporated since its feedback scale is always mismatched with users' absolute preferences. With effectively collecting and understanding the relative feedback from an interactive manner, we further propose a new bandit algorithm, which we call RelativeConUCB. The experiments on both synthetic and real-world datasets validate the advantage of our proposed method, compared to the existing bandit algorithms in the conversational recommender systems.},
-booktitle = {Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval},
-pages = {1400–1409},
-numpages = {10},
-keywords = {bandit feedback, conversational recommender system, online learning, relative feedback},
-location = {Virtual Event, Canada},
-series = {SIGIR '21},
-langid = {english}
+  author    = {Xie, Zhihui and Yu, Tong and Zhao, Canzhe and Li, Shuai},
+  title     = {Comparison-based Conversational Recommender System with Relative Bandit Feedback},
+  year      = {2021},
+  isbn      = {9781450380379},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  url       = {https://doi.org/10.1145/3404835.3462920},
+  doi       = {10.1145/3404835.3462920},
+  abstract  = {With the recent advances of conversational recommendations, the recommender system is able to actively and dynamically elicit user preference via conversational interactions. To achieve this, the system periodically queries users' preference on attributes and collects their feedback. However, most existing conversational recommender systems only enable the user to provide absolute feedback to the attributes. In practice, the absolute feedback is usually limited, as the users tend to provide biased feedback when expressing the preference. Instead, the user is often more inclined to express comparative preferences, since user preferences are inherently relative. To enable users to provide comparative preferences during conversational interactions, we propose a novel comparison-based conversational recommender system. The relative feedback, though more practical, is not easy to be incorporated since its feedback scale is always mismatched with users' absolute preferences. With effectively collecting and understanding the relative feedback from an interactive manner, we further propose a new bandit algorithm, which we call RelativeConUCB. The experiments on both synthetic and real-world datasets validate the advantage of our proposed method, compared to the existing bandit algorithms in the conversational recommender systems.},
+  booktitle = {Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  pages     = {1400–1409},
+  numpages  = {10},
+  keywords  = {bandit feedback, conversational recommender system, online learning, relative feedback},
+  location  = {Virtual Event, Canada},
+  series    = {SIGIR '21},
+  langid    = {english}
+}
+
+@misc{zheng2023judgingllmasajudgemtbenchchatbot,
+  title         = {Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena},
+  author        = {Lianmin Zheng and Wei-Lin Chiang and Ying Sheng and Siyuan Zhuang and Zhanghao Wu and Yonghao Zhuang and Zi Lin and Zhuohan Li and Dacheng Li and Eric P. Xing and Hao Zhang and Joseph E. Gonzalez and Ion Stoica},
+  year          = {2023},
+  eprint        = {2306.05685},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2306.05685},
+  langid        = {english}
+}
+
+@inproceedings{schatzmann-etal-2007-agenda,
+  title     = {Agenda-Based User Simulation for Bootstrapping a {POMDP} Dialogue System},
+  author    = {Schatzmann, Jost  and
+               Thomson, Blaise  and
+               Weilhammer, Karl  and
+               Ye, Hui  and
+               Young, Steve},
+  editor    = {Sidner, Candace  and
+               Schultz, Tanja  and
+               Stone, Matthew  and
+               Zhai, ChengXiang},
+  booktitle = {Human Language Technologies 2007: The Conference of the {N}orth {A}merican Chapter of the {A}ssociation for {C}omputational {L}inguistics; Companion Volume, Short Papers},
+  month     = apr,
+  year      = {2007},
+  address   = {Rochester, New York},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/N07-2038/},
+  pages     = {149--152},
+  langid    = {english}
+}
+
+@inproceedings{wang-etal-2024-large-language-models-fair,
+  title     = {Large Language Models are not Fair Evaluators},
+  author    = {Wang, Peiyi  and
+               Li, Lei  and
+               Chen, Liang  and
+               Cai, Zefan  and
+               Zhu, Dawei  and
+               Lin, Binghuai  and
+               Cao, Yunbo  and
+               Kong, Lingpeng  and
+               Liu, Qi  and
+               Liu, Tianyu  and
+               Sui, Zhifang},
+  editor    = {Ku, Lun-Wei  and
+               Martins, Andre  and
+               Srikumar, Vivek},
+  booktitle = {Proceedings of the 62nd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)},
+  month     = aug,
+  year      = {2024},
+  address   = {Bangkok, Thailand},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2024.acl-long.511/},
+  doi       = {10.18653/v1/2024.acl-long.511},
+  pages     = {9440--9450},
+  abstract  = {In this paper, we uncover a positional bias in the evaluation paradigm of adopting large language models (LLMs), e.g., GPT-4, as a referee to score and compare the quality of responses generated by candidate models. We find that the quality ranking of candidate responses can be easily hacked by simply altering their order of appearance in the context. This manipulation allows us to skew the evaluation result, making one model appear considerably superior to the other, e.g., Vicuna-13B could beat ChatGPT on 66 over 80 tested queries with ChatGPT as an evaluator. We propose a simple yet effective calibration framework to address our discovered positional bias.To evaluate the effectiveness of our framework, we manually annotate the ``win/tie/lose'' outcomes of responses from ChatGPT and Vicuna-13B in the Vicuna Benchmark{'}s question prompt. Extensive experiments demonstrate that our approach successfully alleviates evaluation bias, resulting in closer alignment with human judgments.},
+  langid    = {english}
 }
